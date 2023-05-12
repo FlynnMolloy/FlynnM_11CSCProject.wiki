@@ -35,11 +35,3 @@ During Friday and week 4, we will continue our project repository.
 
 ### Sources
 Mr Ganess
-
-## Friday 12/05/23
-
-### Events
-
-### Future
-
-### Sources
