@@ -5,3 +5,10 @@ We readied our GitHub wikis today. We created our past diary entries on the GitH
 We will continue working on our GitHub repository and our project here forth.
 ### Sources
 Mr Ganess
+## Monday 13/05/23
+### Events
+We continued our GitHub diary entries.
+### Future
+We will continue working on our GitHub repository and our project here forth.
+### Sources
+Mr Wong
