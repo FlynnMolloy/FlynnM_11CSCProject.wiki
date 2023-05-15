@@ -6,6 +6,8 @@ We will continue working on our GitHub repository and our project here forth.
 ### Sources
 Mr Ganess
 ‏‏‎ ‎
+‏‏‎ ‎
+‏‏‎ ‎
 # Monday 13/05/23
 ### Events
 We continued our GitHub diary entries.
