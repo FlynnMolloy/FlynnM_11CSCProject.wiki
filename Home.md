@@ -1,4 +1,4 @@
-Welcome to the FlynnM_11CSCProject wiki!
+Welcome to the Flynn Molloy 11CSC Project Wiki!
+# Home
 
-# My Project
 
