@@ -16,7 +16,11 @@ I will use these tools to develop my outcome:
 * VSCode
 * Google Docs/Sheets
 
-The implications of this project will be that the target audience will have fun games to play
+Some implications of this project are:
+* The game will be relevant and enjoyable to the end-user
+* The game must function well and have good usability
+* The game must look nice 
+* The game must be entirely by me otherwise I would be infringing on copyright
 
 I will be using GitHub's versions control features for this project.
 
