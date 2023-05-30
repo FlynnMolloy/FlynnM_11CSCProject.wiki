@@ -4,8 +4,7 @@ I am going to make a games compendium over 5 weeks.
 
 This games compendium will allow users to play a game of their choice.
 
-My target users are boys around my same age.
-
+My target users are boys around my same age. 
 The requirements of my outcome are that:
 * It must be reliable
 * It must work well
@@ -17,7 +16,7 @@ I will use these tools to develop my outcome:
 * VSCode
 * Google Docs/Sheets
 
-Implications
+The implications of this project will be that the target audience will have fun games to play
 
 I will be using GitHub's versions control features for this project.
 
