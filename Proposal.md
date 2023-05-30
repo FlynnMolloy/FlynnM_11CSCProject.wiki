@@ -1,0 +1,34 @@
+# Proposal 💯 
+
+I am going to make a games compendium over 5 weeks.
+
+This games compendium will allow users to play a game of their choice.
+
+My target users are boys around my same age.
+
+The requirements of my outcome are that:
+* It must be reliable
+* It must work well
+* It must be easy to understand for the reader
+* It must be robust
+
+I will use these tools to develop my outcome:
+* GitHub
+* VSCode
+* Google Docs/Sheets
+
+Implications
+
+I will be using GitHub's versions control features for this project.
+
+Components of my project:
+* The GitHub Wiki
+* Google Doc reports
+* IPO tables
+* Trace tables
+* Pseudocode
+* The code
+
+
+
+## Week 1
