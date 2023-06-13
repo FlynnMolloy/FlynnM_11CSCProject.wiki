@@ -38,7 +38,7 @@ I will be using GitHub's versions control features for this project.
 
 
 
-## Week 1
+## Week 1 - Phase 1
 
 * Planning
 * IPO tables
@@ -46,7 +46,7 @@ I will be using GitHub's versions control features for this project.
 * Tracetable for menu
 * Code menu
 
-## Week 2
+## Week 2 - Phase 2
 
 * Choose first game
 * IPO tables
@@ -55,7 +55,7 @@ I will be using GitHub's versions control features for this project.
 * Code game
 * Implement game into menu
 
-## Week 3
+## Week 3 - Phase 3
 
 * Choose second game
 * IPO tables
