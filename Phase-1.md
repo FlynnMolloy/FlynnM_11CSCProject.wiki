@@ -1,4 +1,4 @@
-# Menu - Phase 1
+# Phase 1 - Menu
 
 The first week was skipped due to me contracting COVID-19.
 
