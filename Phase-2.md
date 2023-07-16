@@ -14,5 +14,5 @@ Today I finished my tracetables, and nearly finished my code.
 In the future, I plan to finish my code and begin the next phase of my project.
 
 ### 09/07
-Today I finished my code.
+Today I finished my code.  
 In the future I plan to begin on Phase 3 of my project.
