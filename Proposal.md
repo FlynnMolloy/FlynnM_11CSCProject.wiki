@@ -1,4 +1,4 @@
-# Proposal 💯 
+# Proposal 
 
 I am going to make a games compendium over 5 weeks.
 
@@ -38,7 +38,7 @@ I will be using GitHub's versions control features for this project.
 
 
 
-## Week 1 - Phase 1
+## Phase 1
 
 * Planning
 * IPO tables
@@ -46,7 +46,7 @@ I will be using GitHub's versions control features for this project.
 * Tracetable for menu
 * Code menu
 
-## Week 2 - Phase 2
+## Phase 2
 
 * Choose first game
 * IPO tables
@@ -55,7 +55,7 @@ I will be using GitHub's versions control features for this project.
 * Code game
 * Implement game into menu
 
-## Week 3 - Phase 3
+## Phase 3
 
 * Choose second game
 * IPO tables
@@ -63,9 +63,3 @@ I will be using GitHub's versions control features for this project.
 * Tracetable for game
 * Code game
 * Implement game into menu
-
-## Week 4
-
-* Finish off any unfinished work
-* Polish off report
-* :trollface:
